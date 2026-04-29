@@ -1,0 +1,72 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --brand-primary: #0060B1;
+  --brand-secondary: #00AEEF;
+  --brand-text-dark: #231F20;
+  --brand-text-muted: #6B7280;
+  --brand-font: 'Poppins', sans-serif;
+}
+
+body {
+  font-family: var(--brand-font);
+  color: var(--brand-text-dark);
+  background-color: white;
+  min-height: 100vh;
+  font-size: 1rem;
+  line-height: 1.5rem;
+}
+
+/* Global utility classes for dynamic branding */
+.bg-brand-primary {
+  background-color: var(--brand-primary);
+}
+
+.text-brand-primary {
+  color: var(--brand-primary);
+}
+
+.border-brand-primary {
+  border-color: var(--brand-primary);
+}
+
+.bg-brand-secondary {
+  background-color: var(--brand-secondary);
+}
+
+.text-brand-secondary {
+  color: var(--brand-secondary);
+}
+
+input:focus,
+select:focus,
+textarea:focus,
+button:focus {
+  outline: none;
+  /* Optionally, remove default box-shadow that some browsers (e.g., Chrome) might add */
+  box-shadow: none;
+}
+
+a {
+  text-decoration: none;
+}
+
+/* Hide scrollbar for Chrome, Safari and Opera */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+/* Hide scrollbar for IE, Edge and Firefox */
+.no-scrollbar {
+  -ms-overflow-style: none;  /* IE and Edge */
+  scrollbar-width: none;  /* Firefox */
+}
+
+@keyframes scan {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(280px); }
+}
